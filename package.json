@@ -1,0 +1,27 @@
+{
+  "name": "e2etest",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:report": "playwright show-report",
+    "test:e2e:install": "playwright install",
+    "generate": "node scripts/generate-e2e.js",
+    "crawl": "tsx scripts/crawlee.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "chrome-launcher": "^1.2.1",
+    "lighthouse": "^13.0.1",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "crawlee": "^3.15.3"
+  }
+}
